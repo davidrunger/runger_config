@@ -111,7 +111,7 @@ GEM
     date (3.7.1)
     diff-lcs (1.6.2)
     drb (2.3.0)
-    ejson (1.7.1)
+    ejson (1.7.2)
     erb (6.1.0)
     erubi (1.13.1)
     ffi (1.17.4)
@@ -438,7 +438,7 @@ CHECKSUMS
   date (3.7.1) sha256=43ee12d968755d823e88b146f226e4d82895988d213aeb3bba7b2583b5e9ded7
   diff-lcs (1.6.2) sha256=9ae0d2cba7d4df3075fe8cd8602a8604993efc0dfa934cff568969efb1909962
   drb (2.3.0) sha256=f9565086a6f73af41499c3ccc051dc5211a8e085816eaae61802105cb42e6118
-  ejson (1.7.1) sha256=850c3cbca6d8f41ba31e67ede0abe23ccc1a2e00f6c16449996732b090e95b59
+  ejson (1.7.2) sha256=8e1bd357fb6429f1ba8a87d1fc14b3014ca3fcd02a87e0fae5c0baa8b4c66064
   erb (6.1.0) sha256=23b3069b7da84f36519eb4a18f40bb8e79b98efa9afacdaaf19e39eff350037b
   erubi (1.13.1) sha256=a082103b0885dbc5ecf1172fede897f9ebdb745a4b97a5e8dc63953db1ee4ad9
   ffi (1.17.4) sha256=bcd1642e06f0d16fc9e09ac6d49c3a7298b9789bcb58127302f934e437d60acf
