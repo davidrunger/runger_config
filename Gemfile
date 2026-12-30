@@ -7,7 +7,6 @@ source 'https://rubygems.org'
 group :development, :test do
   gem 'ammeter'
   gem 'ejson'
-  gem 'pry-byebug', require: false, github: 'davidrunger/pry-byebug'
   gem 'rake'
   gem 'rubocop'
   gem 'rubocop-md'
